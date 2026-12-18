@@ -1,0 +1,13 @@
+{
+  "story": "雨后高架站，短发信使追一只滚向桥外的银色信筒，险些失手，最终救回。",
+  "mode": "text",
+  "seconds": 12,
+  "aspect": "16:9",
+  "characters": ["深蓝短发、朱红短围巾、白色左手套的信使"],
+  "must_keep": ["只有一个信筒", "左手抓筒，右臂勾住黄柱", "无战斗、无超能力、无爆炸"],
+  "start_frame": null,
+  "end_frame": null,
+  "dialogue": "无",
+  "max_chars": 800,
+  "output": "json"
+}
