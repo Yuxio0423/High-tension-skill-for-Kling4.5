@@ -11,3 +11,5 @@
 程序式调用：将「通用母提示词.txt」全文放入指令区，将 references/request.json 的内容作为一条用户消息。mode 填 text 或 frames；后者给 start_frame / end_frame 两端描述或按序附图。max_chars 只限制正向正文。output 填 json 时，预期返回 {"mode":"text","seconds":12,"aspect":"16:9","prompt":"带时间码的完整正文","avoid":["按场景生成的约束"]}。只将 prompt 传给视频输入框。若有独立负面词框，可把 avoid 用逗号连接；没有就把最关键的一条改写成画面要求，贴在正文末尾。示例是通用消息约定，不依赖特定厂商接口。
 
 想复盘生成结果：附上成片并说“先找最影响张力的一个时间段，写可替换段，保留前后镜头方向和总时长”。支持看视频的模型可以直接比较；只支持文字的模型，请补充对应秒数的画面描述。
+
+可选表现：look=auto/cel/ink 控制画法，physics=real/fantasy 控制世界规则，impact=auto/brush/physical 控制碰撞瞬间。字段可省略。例如“雨中赛艇，墨线画风，完全真实，不闪白”，对应 ink、real、physical。三者互不捆绑。参考片只借节奏时请注明要保留的题材和造型。
